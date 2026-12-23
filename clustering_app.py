@@ -12,7 +12,7 @@ from sklearn.cluster import MiniBatchKMeans
 MODEL_NAME = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
 model = SentenceTransformer(MODEL_NAME)
 
-
+file_path = "https://raw.githubusercontent.com/kostismatz/clustering_excel/main/title.combined.xlsx"
 def run(file_path):
 
     df = pd.read_excel(file_path)
