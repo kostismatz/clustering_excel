@@ -1,0 +1,30 @@
+name: Run Excel Processor
+
+on:
+  workflow_dispatch:
+
+jobs:
+  run-python:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Download repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install libraries
+        run: |
+          pip install pandas openpyxl
+
+      - name: Run Python code
+        run: python main.py
+
+      - name: Save new Excel
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-excel
+          path: output.xlsx
