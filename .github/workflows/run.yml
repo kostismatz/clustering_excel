@@ -18,7 +18,7 @@ jobs:
 
       - name: Install libraries
         run: |
-          pip install pandas openpyxl
+          pip install pandas openpyxl sentence-transformers
 
       - name: Run Python code
         run: python clustering_app.py
