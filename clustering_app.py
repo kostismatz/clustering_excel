@@ -20,7 +20,7 @@ from openpyxl.styles import Font
 
 N_CLUSTERS = 20
 
-TOTAL_SAMPLE_SIZE = 200
+TOTAL_SAMPLE_SIZE = 80
 
 SEMANTIC_THRESHOLD = 0.70
 
