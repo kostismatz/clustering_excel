@@ -14,11 +14,17 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.12'
+          python-version: '3.11'
+
+      - name: Upgrade pip
+        run: python -m pip install --upgrade pip
 
       - name: Install libraries
         run: |
-          pip install pandas openpyxl sentence-transformers
+          python -m pip install pandas openpyxl sentence-transformers
+
+      - name: Verify installation
+        run: python -c "from sentence_transformers import SentenceTransformer; print('Library installed successfully')"
 
       - name: Run Python code
         run: python clustering_app.py
