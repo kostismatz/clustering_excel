@@ -31,7 +31,7 @@ MODEL_NAME = (
     "paraphrase-multilingual-MiniLM-L12-v2"
 )
 
-INPUT_FILE = "REMOTE BRANCH.xlsx"
+INPUT_FILE = "REMOTE_BRANCH.xlsx"
 
 OUTPUT_FILE = "clustered_output2.xlsx"
 
